@@ -1,4 +1,4 @@
-#$Header: /home/cvs/date-passover/lib/Date/Passover.pm,v 1.10 2002/08/30 00:06:51 rbowen Exp $
+#$Header: /cvsroot/date-passover/lib/Date/Passover.pm,v 1.10 2002/08/30 00:06:51 rbowen Exp $
 package Date::Passover;
 use Date::GoldenNumber;
 use Date::DayOfWeek;
