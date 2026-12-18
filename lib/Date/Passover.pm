@@ -5,7 +5,7 @@ use Carp;
 use Exporter ();
 use Scalar::Util qw(blessed);
 
-our $VERSION   = '2.05';
+our $VERSION   = '2.06';
 our @ISA       = qw(Exporter);
 our @EXPORT    = qw(passover roshhashanah);
 our @EXPORT_OK = qw(yomkippur sukkot purim shavuot hanukkah);
@@ -252,7 +252,7 @@ use overload
   'bool'   => sub { 1 },
   fallback => 1;
 
-our $VERSION = '2.05';
+our $VERSION = '2.06';
 
 sub _from_rd {
     my ( $class, $rd ) = @_;

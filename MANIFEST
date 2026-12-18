@@ -23,3 +23,4 @@ t/13pod.t
 t/data/hebrew-reference.txt
 t/data/holidays-reference.txt
 t/data/README
+t/14goldennumber-moved.t
