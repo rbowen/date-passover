@@ -1,13 +1,11 @@
 bin/passover
 ChangeLog
-lib/Date/GoldenNumber.pm
 lib/Date/Passover.pm
 LICENSE
 Makefile.PL
 MANIFEST
 README
 t/00load.t
-t/01goldennumber.t
 t/02roshhashanah.t
 t/03passover.t
 t/04reference.t

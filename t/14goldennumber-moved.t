@@ -13,8 +13,7 @@ sub slurp {
     return <$fh>;
 }
 
-TODO: {
-    local $TODO = 'Date::GoldenNumber has not moved out yet';
+{
     ok( !-e 'lib/Date/GoldenNumber.pm', 'lib/Date/GoldenNumber.pm is gone' );
     ok( !-e 't/01goldennumber.t', 't/01goldennumber.t is gone' );
     unlike( slurp('MANIFEST'), qr/GoldenNumber/, 'MANIFEST does not list Date::GoldenNumber' );
